@@ -1,3 +1,5 @@
+import dotenv from 'dotenv';
+dotenv.config();
 import express from "express" 
 import rutas from "./routes/rutas.js"
 import conectarBD from "./bd/bd.js"
